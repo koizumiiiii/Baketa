@@ -3,247 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Baketa - Login Complete</title>
+    <meta name="referrer" content="no-referrer">
+    <title>Baketa アカウントサービスは終了しました - Baketa</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-        }
-        .container {
-            background: white;
-            border-radius: 16px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
-            padding: 48px;
-            max-width: 480px;
-            width: 100%;
-            text-align: center;
-        }
-        .icon {
-            width: 80px;
-            height: 80px;
-            background: linear-gradient(135deg, #9C27B0 0%, #7B1FA2 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 24px;
-        }
-        .icon svg {
-            width: 48px;
-            height: 48px;
-            fill: white;
-        }
-        .logo {
-            font-size: 28px;
-            font-weight: 700;
-            color: #667eea;
-            margin-bottom: 8px;
-        }
-        h1 {
-            color: #333;
-            font-size: 24px;
-            font-weight: 600;
-            margin-bottom: 16px;
-        }
-        p {
-            color: #666;
-            font-size: 16px;
-            line-height: 1.6;
-            margin-bottom: 12px;
-        }
-        .highlight {
-            color: #9C27B0;
-            font-weight: 600;
-        }
-        .steps {
-            background: #f8f9fa;
-            border-radius: 12px;
-            padding: 24px;
-            margin: 24px 0;
-            text-align: left;
-        }
-        .steps h2 {
-            color: #333;
-            font-size: 14px;
-            font-weight: 600;
-            margin-bottom: 16px;
-            text-transform: uppercase;
-            letter-spacing: 0.5px;
-        }
-        .step {
-            display: flex;
-            align-items: flex-start;
-            margin-bottom: 12px;
-        }
-        .step:last-child {
-            margin-bottom: 0;
-        }
-        .step-number {
-            background: #9C27B0;
-            color: white;
-            width: 24px;
-            height: 24px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 12px;
-            font-weight: 600;
-            margin-right: 12px;
-            flex-shrink: 0;
-        }
-        .step-text {
-            color: #555;
-            font-size: 14px;
-            line-height: 1.5;
-            padding-top: 2px;
-        }
-        .footer {
-            margin-top: 24px;
-            padding-top: 24px;
-            border-top: 1px solid #eee;
-        }
-        .footer p {
-            font-size: 13px;
-            color: #999;
-        }
+        body { margin: 0; padding: 24px; font-family: system-ui, sans-serif; background: #f4f5fa; color: #202439; }
+        main { max-width: 640px; margin: 10vh auto; padding: 32px; background: white; border-radius: 16px; }
+        h1 { font-size: 1.7rem; line-height: 1.5; }
+        p { line-height: 1.7; }
+        a { color: #374bb1; overflow-wrap: anywhere; }
+        select { padding: 8px; max-width: 100%; }
     </style>
+    <script src="../shared/i18n.js" defer></script>
 </head>
 <body>
-    <div class="container">
-        <div class="icon">
-            <svg viewBox="0 0 24 24">
-                <path d="M7.5 5.6L10 7 8.6 4.5 10 2 7.5 3.4 5 2l1.4 2.5L5 7zm12 9.8L17 14l1.4 2.5L17 19l2.5-1.4L22 19l-1.4-2.5L22 14zM22 2l-2.5 1.4L17 2l1.4 2.5L17 7l2.5-1.4L22 7l-1.4-2.5zm-7.63 5.29a.996.996 0 0 0-1.41 0L1.29 18.96a.996.996 0 0 0 0 1.41l2.34 2.34c.39.39 1.02.39 1.41 0L16.7 11.05a.996.996 0 0 0 0-1.41l-2.33-2.35zm-1.03 5.49l-2.12-2.12 2.44-2.44 2.12 2.12-2.44 2.44z"/>
-            </svg>
-        </div>
-        <div class="logo">Baketa</div>
-        <h1 id="title">Login Successful</h1>
-        <p id="message">You have been <span class="highlight" id="highlight">successfully</span> logged in.</p>
-
-        <div class="steps">
-            <h2 id="next-steps-title">Next Steps</h2>
-            <div class="step">
-                <div class="step-number">1</div>
-                <div class="step-text" id="step1">Close this page</div>
-            </div>
-            <div class="step">
-                <div class="step-number">2</div>
-                <div class="step-text" id="step2">Return to the Baketa app</div>
-            </div>
-            <div class="step">
-                <div class="step-number">3</div>
-                <div class="step-text" id="step3">You are now logged in</div>
-            </div>
-        </div>
-
-        <div class="footer">
-            <p>&copy; 2025 Baketa. All rights reserved.</p>
-        </div>
-    </div>
-
-    <script src="../shared/i18n.js"></script>
-    <script>
-        const translations = {
-            ja: {
-                title: 'ログインが完了しました',
-                message: 'Magic Linkによる認証が<span class="highlight">成功</span>しました。',
-                nextStepsTitle: '次のステップ',
-                step1: 'このページを閉じてください',
-                step2: 'Baketaアプリに戻ってください',
-                step3: '自動的にログイン状態になっています'
-            },
-            en: {
-                title: 'Login Successful',
-                message: 'You have been <span class="highlight">successfully</span> logged in.',
-                nextStepsTitle: 'Next Steps',
-                step1: 'Close this page',
-                step2: 'Return to the Baketa app',
-                step3: 'You are now logged in'
-            },
-            ko: {
-                title: '로그인이 완료되었습니다',
-                message: 'Magic Link 인증이 <span class="highlight">성공</span>했습니다.',
-                nextStepsTitle: '다음 단계',
-                step1: '이 페이지를 닫아주세요',
-                step2: 'Baketa 앱으로 돌아가주세요',
-                step3: '자동으로 로그인되어 있습니다'
-            },
-            'zh-CN': {
-                title: '登录成功',
-                message: 'Magic Link 认证<span class="highlight">成功</span>。',
-                nextStepsTitle: '下一步',
-                step1: '关闭此页面',
-                step2: '返回 Baketa 应用',
-                step3: '您已自动登录'
-            },
-            'zh-TW': {
-                title: '登入成功',
-                message: 'Magic Link 驗證<span class="highlight">成功</span>。',
-                nextStepsTitle: '下一步',
-                step1: '關閉此頁面',
-                step2: '返回 Baketa 應用程式',
-                step3: '您已自動登入'
-            },
-            fr: {
-                title: 'Connexion réussie',
-                message: 'Vous avez été connecté <span class="highlight">avec succès</span>.',
-                nextStepsTitle: 'Étapes suivantes',
-                step1: 'Fermez cette page',
-                step2: 'Retournez à l\'application Baketa',
-                step3: 'Vous êtes maintenant connecté'
-            },
-            de: {
-                title: 'Anmeldung erfolgreich',
-                message: 'Sie wurden <span class="highlight">erfolgreich</span> angemeldet.',
-                nextStepsTitle: 'Nächste Schritte',
-                step1: 'Schließen Sie diese Seite',
-                step2: 'Kehren Sie zur Baketa-App zurück',
-                step3: 'Sie sind jetzt angemeldet'
-            },
-            it: {
-                title: 'Accesso riuscito',
-                message: 'L\'accesso è stato effettuato <span class="highlight">con successo</span>.',
-                nextStepsTitle: 'Passaggi successivi',
-                step1: 'Chiudi questa pagina',
-                step2: 'Torna all\'app Baketa',
-                step3: 'Sei ora connesso'
-            },
-            es: {
-                title: 'Inicio de sesión exitoso',
-                message: 'Has iniciado sesión <span class="highlight">correctamente</span>.',
-                nextStepsTitle: 'Siguientes pasos',
-                step1: 'Cierra esta página',
-                step2: 'Vuelve a la aplicación Baketa',
-                step3: 'Ya has iniciado sesión'
-            },
-            pt: {
-                title: 'Login realizado com sucesso',
-                message: 'Você foi conectado <span class="highlight">com sucesso</span>.',
-                nextStepsTitle: 'Próximos passos',
-                step1: 'Feche esta página',
-                step2: 'Volte ao aplicativo Baketa',
-                step3: 'Você já está conectado'
-            }
-        };
-
-        applyTranslations(translations, {
-            title: 'title',
-            message: 'message',
-            nextStepsTitle: 'next-steps-title',
-            step1: 'step1',
-            step2: 'step2',
-            step3: 'step3'
-        });
-    </script>
+    <main>
+        <label for="language">Language / 言語</label>
+        <select id="language">
+            <option value="ja">日本語</option>
+            <option value="en">English</option>
+            <option value="ko">한국어</option>
+            <option value="zh-CN">简体中文</option>
+            <option value="zh-TW">繁體中文</option>
+            <option value="fr">Français</option>
+            <option value="de">Deutsch</option>
+            <option value="it">Italiano</option>
+            <option value="es">Español</option>
+            <option value="pt">Português</option>
+        </select>
+        <h1 id="title">Baketa アカウントサービスは終了しました</h1>
+        <p><a id="release" href="https://github.com/koizumiiiii/Baketa/releases/tag/v1.0.0" rel="noreferrer">最終版 v1.0.0</a></p>
+        <p><a id="home" href="../../../index.html">サイトトップ</a></p>
+        <p><span id="contact">個人データ削除の問い合わせ</span>: <a href="mailto:privacy@baketa.app">privacy@baketa.app</a></p>
+    </main>
 </body>
 </html>
