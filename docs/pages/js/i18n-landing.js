@@ -66,7 +66,7 @@ const TRANSLATIONS = {
     "sunset_final": "Baketa development has ended. v1.0.0 has been released as the final version. No further updates, maintenance or support will be provided. The source code will remain available on GitHub.",
     "sunset_services": "The final version removes login, accounts, paid plans (Patreon), promotion codes and Baketa-provided Cloud AI translation.",
     "sunset_free": "Local NLLB-200 translation remains free. You can also use Gemini or Google Cloud Translation with your own API key. You are responsible for third-party service use; API charges depend on your agreement with Google.",
-    "sunset_legacy": "The legacy Relay Server and account service are scheduled to shut down on 2026-11-29. Afterwards, account information, usage logs and crash reports in Supabase, and session information in Cloudflare KV, will be deleted, with completion targeted for 2026-12-13. This deletion schedule replaces the previous retention periods. You may request earlier deletion at privacy@baketa.app.",
+    "sunset_legacy": "The legacy Relay Server, account service and Baketa-provided Cloud AI translation shut down on 2026-12-01. Afterwards, account information, usage logs and crash reports in Supabase, and session information in Cloudflare KV, will be deleted, with completion targeted for 2026-12-13. This deletion schedule replaces the previous retention periods. You may request earlier deletion at privacy@baketa.app.",
     "sunset_update": "If you use an older version, check <a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a> and update to the final v1.0.0. The app does not check for updates automatically.",
     "contact_text": "For privacy inquiries and data deletion requests, the contact remains <a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a>. Product support has ended."
   },
@@ -129,7 +129,7 @@ const TRANSLATIONS = {
     "sunset_final": "Baketaの開発は終了しました。v1.0.0を最終版として公開しました。今後のアップデート・保守・サポートは行いません。ソースコードはGitHubで公開を続けます。",
     "sunset_services": "最終版では、ログイン・アカウント・有料プラン（Patreon）・プロモーションコード・Baketa提供のCloud AI翻訳を廃止します。",
     "sunset_free": "ローカルNLLB-200翻訳は引き続き無料です。自分のAPIキーでGeminiまたはGoogle Cloud Translationも利用できます。第三者サービスの利用は利用者の責任となり、API利用料は利用者とGoogleの契約によります。",
-    "sunset_legacy": "旧Relay Serverとアカウント機能は2026-11-29に停止予定です。その後、Supabase上のアカウント情報・利用ログ・クラッシュレポート、およびCloudflare KVのセッション情報を削除し、2026-12-13までの完了を目標とします。この削除予定は従来の保持期間に代わるものです。それ以前の削除請求はprivacy@baketa.appで受け付けます。",
+    "sunset_legacy": "旧Relay Server・アカウント機能・Baketa提供のCloud AI翻訳は2026-12-01に停止しました。その後、Supabase上のアカウント情報・利用ログ・クラッシュレポート、およびCloudflare KVのセッション情報を削除し、2026-12-13までの完了を目標とします。この削除予定は従来の保持期間に代わるものです。それ以前の削除請求はprivacy@baketa.appで受け付けます。",
     "sunset_update": "旧版をご利用の方は<a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a>をご確認のうえ、最終版v1.0.0に更新してください。アプリによる自動更新確認は行いません。",
     "contact_text": "プライバシーに関するお問い合わせ・データ削除請求は、引き続き<a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a>で受け付けます。製品サポートは終了しています。"
   },
@@ -192,7 +192,7 @@ const TRANSLATIONS = {
     "sunset_final": "Baketa已结束开发。v1.0.0已作为最终版本发布。今后不再提供更新、维护或支持。源代码将继续在GitHub上公开。",
     "sunset_services": "最终版本取消登录、账户、付费方案（Patreon）、促销代码以及Baketa提供的Cloud AI翻译。",
     "sunset_free": "本地NLLB-200翻译仍然免费。您也可以使用自己的API密钥调用Gemini或Google Cloud Translation。使用第三方服务的责任由用户承担，API费用取决于您与Google的协议。",
-    "sunset_legacy": "旧Relay Server和账户功能计划于2026-11-29停止服务。随后将删除Supabase中的账户信息、使用日志、崩溃报告以及Cloudflare KV中的会话信息，目标是在2026-12-13前完成。此删除计划取代原有保留期限。在此之前可通过privacy@baketa.app申请提前删除。",
+    "sunset_legacy": "旧Relay Server、账户功能及Baketa提供的Cloud AI翻译已于2026-12-01停止服务。随后将删除Supabase中的账户信息、使用日志、崩溃报告以及Cloudflare KV中的会话信息，目标是在2026-12-13前完成。此删除计划取代原有保留期限。在此之前可通过privacy@baketa.app申请提前删除。",
     "sunset_update": "旧版本用户请查看<a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a>，并更新至最终版本v1.0.0。应用不会自动检查更新。",
     "contact_text": "隐私咨询和数据删除申请仍可发送至<a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a>。产品支持已结束。"
   },
@@ -255,7 +255,7 @@ const TRANSLATIONS = {
     "sunset_final": "Baketa已結束開發。v1.0.0已作為最終版本發布。今後不再提供更新、維護或支援。原始碼將繼續在GitHub上公開。",
     "sunset_services": "最終版本取消登入、帳戶、付費方案（Patreon）、促銷代碼以及Baketa提供的Cloud AI翻譯。",
     "sunset_free": "本機NLLB-200翻譯仍然免費。您也可以使用自己的API金鑰呼叫Gemini或Google Cloud Translation。使用第三方服務的責任由使用者承擔，API費用取決於您與Google的契約。",
-    "sunset_legacy": "舊Relay Server與帳戶功能預定於2026-11-29停止服務。隨後將刪除Supabase中的帳戶資訊、使用紀錄、當機報告以及Cloudflare KV中的工作階段資訊，目標是在2026-12-13前完成。此刪除計畫取代原有保留期限。在此之前可透過privacy@baketa.app申請提前刪除。",
+    "sunset_legacy": "舊Relay Server、帳戶功能及Baketa提供的Cloud AI翻譯已於2026-12-01停止服務。隨後將刪除Supabase中的帳戶資訊、使用紀錄、當機報告以及Cloudflare KV中的工作階段資訊，目標是在2026-12-13前完成。此刪除計畫取代原有保留期限。在此之前可透過privacy@baketa.app申請提前刪除。",
     "sunset_update": "舊版本使用者請查看<a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a>，並更新至最終版本v1.0.0。應用程式不會自動檢查更新。",
     "contact_text": "隱私權諮詢和資料刪除申請仍可寄至<a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a>。產品支援已結束。"
   },
@@ -318,7 +318,7 @@ const TRANSLATIONS = {
     "sunset_final": "Baketa 개발이 종료되었습니다. v1.0.0이 최종 버전으로 공개되었습니다. 향후 업데이트, 유지보수 및 지원은 제공하지 않습니다. 소스 코드는 GitHub에서 계속 공개됩니다.",
     "sunset_services": "최종 버전에서는 로그인, 계정, 유료 플랜(Patreon), 프로모션 코드 및 Baketa 제공 Cloud AI 번역이 폐지됩니다.",
     "sunset_free": "로컬 NLLB-200 번역은 계속 무료입니다. 자신의 API 키로 Gemini 또는 Google Cloud Translation을 사용할 수도 있습니다. 제3자 서비스 이용은 사용자의 책임이며 API 요금은 사용자와 Google의 계약에 따릅니다.",
-    "sunset_legacy": "기존 Relay Server와 계정 기능은 2026-11-29에 종료될 예정입니다. 이후 Supabase의 계정 정보, 이용 로그, 충돌 보고서 및 Cloudflare KV의 세션 정보를 삭제하며, 2026-12-13까지 완료하는 것을 목표로 합니다. 이 삭제 일정은 기존 보관 기간을 대체합니다. 그 이전의 삭제 요청은 privacy@baketa.app으로 보내주세요.",
+    "sunset_legacy": "기존 Relay Server, 계정 기능 및 Baketa 제공 Cloud AI 번역은 2026-12-01에 종료되었습니다. 이후 Supabase의 계정 정보, 이용 로그, 충돌 보고서 및 Cloudflare KV의 세션 정보를 삭제하며, 2026-12-13까지 완료하는 것을 목표로 합니다. 이 삭제 일정은 기존 보관 기간을 대체합니다. 그 이전의 삭제 요청은 privacy@baketa.app으로 보내주세요.",
     "sunset_update": "구버전 사용자는 <a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a>를 확인하고 최종 버전 v1.0.0으로 업데이트해 주세요. 앱은 업데이트를 자동으로 확인하지 않습니다.",
     "contact_text": "개인정보 문의 및 데이터 삭제 요청은 계속 <a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a>으로 보내실 수 있습니다. 제품 지원은 종료되었습니다."
   },
@@ -381,7 +381,7 @@ const TRANSLATIONS = {
     "sunset_final": "El desarrollo de Baketa ha terminado. La v1.0.0 se ha publicado como versión final. No habrá más actualizaciones, mantenimiento ni soporte. El código fuente seguirá disponible en GitHub.",
     "sunset_services": "La versión final elimina el inicio de sesión, las cuentas, los planes de pago (Patreon), los códigos promocionales y la traducción Cloud AI proporcionada por Baketa.",
     "sunset_free": "La traducción local NLLB-200 sigue siendo gratuita. También puedes usar Gemini o Google Cloud Translation con tu propia clave API. El uso de servicios de terceros es tu responsabilidad; las tarifas API dependen de tu contrato con Google.",
-    "sunset_legacy": "Está previsto que el antiguo Relay Server y las cuentas dejen de funcionar el 2026-11-29. Después se eliminarán los datos de cuenta, los registros de uso y los informes de fallos de Supabase, así como la información de sesión de Cloudflare KV, con el objetivo de finalizar el 2026-12-13. Este calendario sustituye los anteriores plazos de conservación. Puedes solicitar la eliminación anticipada en privacy@baketa.app.",
+    "sunset_legacy": "El antiguo Relay Server, las cuentas y la traducción Cloud AI proporcionada por Baketa dejaron de funcionar el 2026-12-01. Después se eliminarán los datos de cuenta, los registros de uso y los informes de fallos de Supabase, así como la información de sesión de Cloudflare KV, con el objetivo de finalizar el 2026-12-13. Este calendario sustituye los anteriores plazos de conservación. Puedes solicitar la eliminación anticipada en privacy@baketa.app.",
     "sunset_update": "Si usas una versión anterior, consulta <a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a> y actualiza a la versión final v1.0.0. La aplicación no comprueba automáticamente si hay actualizaciones.",
     "contact_text": "Para consultas de privacidad y solicitudes de eliminación, el contacto sigue siendo <a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a>. El soporte del producto ha terminado."
   },
@@ -444,7 +444,7 @@ const TRANSLATIONS = {
     "sunset_final": "Le développement de Baketa est terminé. La v1.0.0 a été publiée en tant que version finale. Aucune mise à jour, maintenance ni assistance ne sera assurée. Le code source restera disponible sur GitHub.",
     "sunset_services": "La version finale supprime la connexion, les comptes, les offres payantes (Patreon), les codes promotionnels et la traduction Cloud AI fournie par Baketa.",
     "sunset_free": "La traduction locale NLLB-200 reste gratuite. Vous pouvez aussi utiliser Gemini ou Google Cloud Translation avec votre propre clé API. L'utilisation de services tiers relève de votre responsabilité ; les frais API dépendent de votre contrat avec Google.",
-    "sunset_legacy": "L'arrêt de l'ancien Relay Server et des comptes est prévu le 2026-11-29. Les informations de compte, journaux d'utilisation et rapports de plantage dans Supabase, ainsi que les informations de session dans Cloudflare KV, seront ensuite supprimés, avec un objectif de fin au 2026-12-13. Ce calendrier remplace les anciennes durées de conservation. Vous pouvez demander une suppression anticipée à privacy@baketa.app.",
+    "sunset_legacy": "L'ancien Relay Server, les comptes et la traduction Cloud AI fournie par Baketa ont été arrêtés le 2026-12-01. Les informations de compte, journaux d'utilisation et rapports de plantage dans Supabase, ainsi que les informations de session dans Cloudflare KV, seront ensuite supprimés, avec un objectif de fin au 2026-12-13. Ce calendrier remplace les anciennes durées de conservation. Vous pouvez demander une suppression anticipée à privacy@baketa.app.",
     "sunset_update": "Si vous utilisez une ancienne version, consultez <a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a> et passez à la version finale v1.0.0. L’application ne recherche pas automatiquement les mises à jour.",
     "contact_text": "Pour les questions de confidentialité et les demandes de suppression, le contact reste <a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a>. L’assistance produit est terminée."
   },
@@ -507,7 +507,7 @@ const TRANSLATIONS = {
     "sunset_final": "Die Entwicklung von Baketa ist beendet. v1.0.0 wurde als letzte Version veröffentlicht. Es wird keine weiteren Updates, Wartung oder Support geben. Der Quellcode bleibt auf GitHub verfügbar.",
     "sunset_services": "In der letzten Version entfallen Anmeldung, Konten, kostenpflichtige Tarife (Patreon), Aktionscodes und die von Baketa bereitgestellte Cloud AI-Übersetzung.",
     "sunset_free": "Die lokale Übersetzung mit NLLB-200 bleibt kostenlos. Du kannst auch Gemini oder Google Cloud Translation mit deinem eigenen API-Schlüssel verwenden. Die Nutzung von Drittanbieterdiensten liegt in deiner Verantwortung; API-Gebühren richten sich nach deiner Vereinbarung mit Google.",
-    "sunset_legacy": "Der bisherige Relay Server und die Kontofunktionen sollen am 2026-11-29 abgeschaltet werden. Danach werden Kontoinformationen, Nutzungsprotokolle und Absturzberichte in Supabase sowie Sitzungsinformationen in Cloudflare KV gelöscht. Der Abschluss ist bis zum 2026-12-13 vorgesehen. Dieser Löschplan ersetzt die bisherigen Aufbewahrungsfristen. Eine frühere Löschung kannst du unter privacy@baketa.app beantragen.",
+    "sunset_legacy": "Der bisherige Relay Server, die Kontofunktionen und die von Baketa bereitgestellte Cloud AI-Übersetzung wurden am 2026-12-01 abgeschaltet. Danach werden Kontoinformationen, Nutzungsprotokolle und Absturzberichte in Supabase sowie Sitzungsinformationen in Cloudflare KV gelöscht. Der Abschluss ist bis zum 2026-12-13 vorgesehen. Dieser Löschplan ersetzt die bisherigen Aufbewahrungsfristen. Eine frühere Löschung kannst du unter privacy@baketa.app beantragen.",
     "sunset_update": "Wenn du eine ältere Version nutzt, prüfe <a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a> und aktualisiere auf die letzte Version v1.0.0. Die App sucht nicht automatisch nach Updates.",
     "contact_text": "Für Datenschutzanfragen und Löschanträge bleibt <a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a> erreichbar. Der Produktsupport ist beendet."
   },
@@ -570,7 +570,7 @@ const TRANSLATIONS = {
     "sunset_final": "Lo sviluppo di Baketa è terminato. La v1.0.0 è stata pubblicata come versione finale. Non saranno forniti ulteriori aggiornamenti, manutenzione o assistenza. Il codice sorgente resterà disponibile su GitHub.",
     "sunset_services": "La versione finale elimina accesso, account, piani a pagamento (Patreon), codici promozionali e traduzione Cloud AI fornita da Baketa.",
     "sunset_free": "La traduzione locale NLLB-200 resta gratuita. Puoi anche usare Gemini o Google Cloud Translation con la tua chiave API. L'uso dei servizi di terze parti è sotto la tua responsabilità; i costi API dipendono dal tuo contratto con Google.",
-    "sunset_legacy": "La disattivazione del precedente Relay Server e degli account è prevista per il 2026-11-29. In seguito verranno eliminati i dati degli account, i registri di utilizzo e i rapporti sugli arresti anomali in Supabase, nonché i dati delle sessioni in Cloudflare KV, con completamento previsto entro il 2026-12-13. Questo programma sostituisce i precedenti periodi di conservazione. Puoi richiedere una cancellazione anticipata a privacy@baketa.app.",
+    "sunset_legacy": "Il precedente Relay Server, gli account e la traduzione Cloud AI fornita da Baketa sono stati disattivati il 2026-12-01. In seguito verranno eliminati i dati degli account, i registri di utilizzo e i rapporti sugli arresti anomali in Supabase, nonché i dati delle sessioni in Cloudflare KV, con completamento previsto entro il 2026-12-13. Questo programma sostituisce i precedenti periodi di conservazione. Puoi richiedere una cancellazione anticipata a privacy@baketa.app.",
     "sunset_update": "Se usi una versione precedente, consulta <a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a> e aggiorna alla versione finale v1.0.0. L’app non verifica automaticamente la presenza di aggiornamenti.",
     "contact_text": "Per domande sulla privacy e richieste di cancellazione, il contatto resta <a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a>. L’assistenza al prodotto è terminata."
   },
@@ -633,7 +633,7 @@ const TRANSLATIONS = {
     "sunset_final": "O desenvolvimento do Baketa foi encerrado. A v1.0.0 foi publicada como versão final. Não haverá mais atualizações, manutenção ou suporte. O código-fonte continuará disponível no GitHub.",
     "sunset_services": "A versão final remove login, contas, planos pagos (Patreon), códigos promocionais e a tradução Cloud AI fornecida pelo Baketa.",
     "sunset_free": "A tradução local NLLB-200 continua gratuita. Você também pode usar Gemini ou Google Cloud Translation com sua própria chave API. O uso de serviços de terceiros é de sua responsabilidade; as cobranças de API dependem do seu contrato com o Google.",
-    "sunset_legacy": "O antigo Relay Server e as contas serão desativados em 2026-11-29, conforme previsto. Depois, serão excluídos os dados de conta, registros de uso e relatórios de falhas no Supabase, além dos dados de sessão no Cloudflare KV, com conclusão prevista até 2026-12-13. Este cronograma substitui os prazos de retenção anteriores. Você pode solicitar a exclusão antecipada pelo endereço privacy@baketa.app.",
+    "sunset_legacy": "O antigo Relay Server, as contas e a tradução Cloud AI fornecida pelo Baketa foram desativados em 2026-12-01. Depois, serão excluídos os dados de conta, registros de uso e relatórios de falhas no Supabase, além dos dados de sessão no Cloudflare KV, com conclusão prevista até 2026-12-13. Este cronograma substitui os prazos de retenção anteriores. Você pode solicitar a exclusão antecipada pelo endereço privacy@baketa.app.",
     "sunset_update": "Se você usa uma versão antiga, consulte o <a href=\"https://github.com/koizumiiiii/Baketa/releases/latest\">GitHub Releases</a> e atualize para a versão final v1.0.0. O aplicativo não verifica atualizações automaticamente.",
     "contact_text": "Para dúvidas sobre privacidade e pedidos de exclusão, o contato continua sendo <a href=\"mailto:privacy@baketa.app\">privacy@baketa.app</a>. O suporte ao produto foi encerrado."
   }
